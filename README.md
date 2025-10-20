@@ -1,5 +1,12 @@
 # Super Mario Clone - Juego en Python (Pygame)
 
+# Super Mario Clone (Python + Pygame)
+
+## Cómo ejecutar
+1. Instalar dependencias:
+   ```bash
+   pip install -r requirements.txt
+
 ## Descripción
 Juego de plataformas simple tipo Mario, hecho en Python con la librería `pygame`.
 
